@@ -13,4 +13,4 @@
 
 ## 사용법
 
-[사용설명서](user-guide.md): 작업 세트 만들기, 탭 설정, 업데이트와 제거, 단축키
+[사용설명서](https://taeznet.github.io/JustStart/user-guide.html): 작업 세트 만들기, 탭 설정, 업데이트와 제거, 단축키
